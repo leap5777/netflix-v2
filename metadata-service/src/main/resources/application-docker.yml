@@ -1,0 +1,19 @@
+spring:
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://localhost:5432/metadata}
+    username: ${spring.datasource.username:${SPRING_DATASOURCE_USERNAME:dbadmin}}
+    password: ${spring.datasource.password:${SPRING_DATASOURCE_PASSWORD:dev}}
+  jpa:
+    hibernate:
+      ddl-auto: validate
+  flyway:
+    enabled: true
+
+server:
+  port: 8081
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics

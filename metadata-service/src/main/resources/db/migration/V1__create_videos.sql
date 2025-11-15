@@ -1,0 +1,1 @@
+CREATE TABLE videos (id UUID PRIMARY KEY,title TEXT NOT NULL,description TEXT,status VARCHAR(32) NOT NULL,manifest_path TEXT,thumbnail_path TEXT,created_at TIMESTAMPTZ NOT NULL DEFAULT now(),updated_at TIMESTAMPTZ NOT NULL DEFAULT now());
